@@ -1,0 +1,44 @@
+ body{
+        background-color: black;
+        color: white;
+    }
+.container{
+        width: 370px;
+        height: 100px;
+        background-color: rgb(73, 71, 67);
+        border-radius: 5px;
+        margin-inline-start: 25%;
+        box-shadow: 4px 4px 8px 0 rgba(0, 0, 0, .25);
+        border: 1px solid rgba(255, 255, 255, 0.05);
+        text-align: center;
+        text-decoration: none;
+        padding-bottom: 50px;
+        margin-top: 90px;
+}
+        
+.filters {
+    margin-inline-start: 25%;
+        border-radius: 10px;
+        margin-top: 20px;
+}
+    table {
+        margin-inline-start: 25%;
+        
+    }
+    td {
+        border-bottom: 1px solid gray;
+    }
+    th {
+        border-bottom: 1px solid gray;
+    }
+    .container2 {
+        width: auto;
+        height: fit-content;
+        background-color: black;
+        border: 1px solid grey;
+    }
+.flex-container {
+    margin-inline-end: 230px;
+    padding-top: 30px;
+    justify-content: flex-start baseline;
+}
